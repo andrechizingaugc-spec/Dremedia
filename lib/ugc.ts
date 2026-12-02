@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-11-27";
+export const SNAPSHOT_DATE = "2026-12-02";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -276,6 +276,7 @@ const POLIFLY_ROWS: Row[] = [
   ["tt-7650552274363632926", "Kalshi", "takeapoint", "20M", "93K", 0.5, "2026-06-12", "Interview & podcast", "finance", "Left or right? (UFC fight odds)", 68, "pf-breakdown"],
   ["tt-7689990366874914079", "Kalshi", "amir8nouri", "20M", "76K", 0.4, "2026-09-26", "Reacts to the app", "finance", "0 chance Drake Maye goes from MVP candidate to bumming out", 35, "pf-pick"],
   ["tt-7695838401303465229", "Kalshi", "outjuggin0078", "862K", "106K", 14.3, "2026-10-12", "Storytime & rant", "finance", "Kalshi is your ticket out", 24, "pf-math"],
+  ["tt-7713357055721065758", "Kalshi", "dudeski.talks.ball", "738K", "2.8K", 0.4, "2026-11-28", "Explainer + screen", "finance", "Is Texas a sleeper in the CFP? Kalshi has them at 11% and I disagree", 46, "pf-breakdown"],
   ["tt-7656317501197815054", "Kalshi", "beckett2jiggy", "105K", "14K", 15.2, "2026-06-28", "Text + daily moment", "finance", "Yeah y'all got it", 8, "pf-pick"],
   ["tt-7705536543435410718", "Kalshi", "takeapoint", "76K", "3.7K", 5.2, "2026-11-07", "Interview & podcast", "finance", "Johnny Walker KO'd Waldo (UFC Fight Night odds)", 25, "pf-breakdown"],
   ["tt-7702949002983116062", "Kalshi", "takeapoint", "76K", "4K", 5.7, "2026-10-31", "Interview & podcast", "finance", "Is 40 crazy? (UFC lightweight odds)", 87, "pf-breakdown"],
