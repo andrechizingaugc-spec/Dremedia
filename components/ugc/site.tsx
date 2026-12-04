@@ -21,6 +21,7 @@ export const PAGES = [
   { href: "/ugc/viral", label: "Going viral", title: "Going viral" },
   { href: "/ugc/scripts", label: "Scripts", title: "Scripts" },
   { href: "/ugc/plan", label: "Plan", title: "Today's 7 videos" },
+  { href: "/ugc/goal", label: "Goal", title: "Goal planner" },
   { href: "/ugc/analytics", label: "Analytics", title: "Analytics" },
   { href: "/ugc/editor", label: "Editor", title: "Video editor" },
   { href: "/ugc/agents", label: "Agents", title: "Agents" },

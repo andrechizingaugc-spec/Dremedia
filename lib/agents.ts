@@ -1,4 +1,4 @@
-// The Dremedia agents: seven prompts, each one job, for getting from what a
+// The Dremedia agents: eight prompts, each one job, for getting from what a
 // month brings in now to the monthly goal. Paste one into Claude (the ones that
 // open websites need Claude in Chrome, the extension, so they work in your own
 // Chrome with your sign-ins). The words in them come from the three campaigns
@@ -7,11 +7,12 @@
 import { CAMPAIGNS, MULTIPLY } from "./campaigns";
 import { DARE_BASE_PAY } from "./dare";
 import { dashboardSteps } from "./bots";
+import { REPORT_SHAPE } from "./goal";
 import { BASE_PATH } from "./mock";
 
 export type AgentCtx = { site: string; monthly: number; goal: number };
 export type Agent = {
-  id: "viral" | "batch" | "editor" | "repurpose" | "scheduler" | "warmup" | "money";
+  id: "viral" | "batch" | "editor" | "repurpose" | "scheduler" | "warmup" | "money" | "analytics";
   name: string;
   job: string;
   /** where to paste it */
@@ -342,6 +343,38 @@ Rules:
 - Never read, copy or repeat bank, card or ID details, even if they're on the page.
 ${SAFE}`,
   },
+  {
+    id: "analytics",
+    name: "Social analytics",
+    job: "Reads your TikTok Studio and Instagram Insights numbers for every video (views, watch time, full watches, skip rate, For You share, comments, shares, saves, follows) and puts them on the Goal page, which tells you where to improve your videos.",
+    runsIn: "Claude in Chrome",
+    when: "Every Sunday at 6pm, before you plan the week's filming",
+    gives: "A report on the Goal page: what to fix first, your best scripts, hooks, lengths and posting times, and your real pay per post for the goal maths.",
+    prompt: (c) => `You're my Social analytics agent. ${me(c)}
+
+You read my own analytics and copy the numbers into my site, which works out where my videos need to improve. You only read.
+
+Set yourself up:
+1. ${CHROME}
+2. Make a routine called "Social analytics" that runs every Sunday at 6pm.
+
+Each run:
+1. TikTok: open https://www.tiktok.com/tiktokstudio and go to Analytics, then Content (or Posts). For every video posted in the last 28 days, open its analytics and read: posted date and time, length (seconds), views, average watch time (seconds), watched full video (%), likes, comments, shares, saves (favorites), new followers from it, and the For You share under traffic sources (%). If I post from more than one TikTok account, ask me to switch accounts myself, then do the same for each.
+2. Instagram: open https://www.instagram.com, go to my profile, then Professional dashboard, then Insights, then Content you shared, Reels, last 30 days. For every reel, open View insights and read: date and time, length, views (plays), average watch time, skip rate (%) if shown, likes, comments, shares, saves and follows. Same for each Instagram account I use.
+3. For each video, copy the hook exactly as it shows on screen in the first seconds (or the first line of the caption if you can't read the screen), and name the script it was filmed from if it matches one on ${c.site}/ugc/plan/ (like "Silent speedrun" or "Claude + Shorts repost #1"). Leave "script" empty if you're not sure.
+4. Write one JSON block in exactly this shape, one entry per video. Numbers as plain numbers (4200, not 4.2K). Percentages as 0–100. Use null for anything the app doesn't show; never guess a number:
+
+${REPORT_SHAPE}
+
+5. Open ${c.site}/ugc/goal/, scroll to "Where to improve", paste the JSON into the box and click "Analyse". Check the page shows the right number of videos.
+6. Send me one short message: how many videos you read, the top 3 things the page says to fix, and my best and worst video with their views.
+
+Rules:
+- Read only. Never post, delete, edit, boost or promote anything, never change a setting, never reply to comments or DMs.
+- Copy numbers exactly as the app shows them. If a page won't load or a number isn't there, put null and tell me.
+- Don't read or copy anything about other people beyond what's on my own analytics pages.
+${SAFE}`,
+  },
 ];
 
 export const agentById = (id: Agent["id"]) => AGENTS.find((a) => a.id === id)!;
@@ -350,7 +383,7 @@ export const agentById = (id: Agent["id"]) => AGENTS.find((a) => a.id === id)!;
 export function allAgentsMarkdown(c: AgentCtx) {
   return [
     "# Dremedia agents\n",
-    `Seven prompts for Claude. Paste each into a new chat. From about ${usd(c.monthly)} a month to ${usd(c.goal)}.\n`,
+    `Eight prompts for Claude. Paste each into a new chat. From about ${usd(c.monthly)} a month to ${usd(c.goal)}.\n`,
     ...AGENTS.map((a) => `## ${a.name}\n\n${a.job}\n\nPaste into: ${a.runsIn}. Runs: ${a.when}. You get: ${a.gives}\n\n~~~\n${a.prompt(c)}\n~~~\n`),
   ].join("\n");
 }
