@@ -18,6 +18,7 @@ const ORDER = [
   ["Post", "scheduler"],
   ["Grow", "warmup"],
   ["Count", "money"],
+  ["Improve", "analytics"],
 ] as const;
 
 export default function AgentsPage() {
@@ -33,7 +34,7 @@ export default function AgentsPage() {
       <PageHead
         eyebrow="Tools"
         title="Agents"
-        sub={`Seven Claude agents, one job each, for getting from ${usd(e.monthly)} a month to ${usd(e.goal)} and past it. Copy a prompt and paste it into a new Claude chat. The ones marked “Claude in Chrome” need the Claude extension, so they work in your own Chrome with your sign-ins.`}
+        sub={`Eight Claude agents, one job each, for getting from ${usd(e.monthly)} a month to ${usd(e.goal)} and past it. Copy a prompt and paste it into a new Claude chat. The ones marked “Claude in Chrome” need the Claude extension, so they work in your own Chrome with your sign-ins.`}
       >
         <button className="dm-btn-ghost" onClick={() => download("dremedia-agents.md", allAgentsMarkdown(ctx), "text/markdown")}>
           <Download size={15} /> Download all
@@ -43,7 +44,7 @@ export default function AgentsPage() {
       <EarningsCard className="mb-5" />
 
       <Panel className="mb-5 p-4 md:p-5">
-        <h2 className="text-[16px] font-semibold tracking-[-0.01em]">How the seven get you there</h2>
+        <h2 className="text-[16px] font-semibold tracking-[-0.01em]">How the eight get you there</h2>
         <p className="mt-1 max-w-3xl text-[14px] leading-relaxed text-dm-muted">
           {m.gap > 0 ? (
             <>
@@ -55,7 +56,7 @@ export default function AgentsPage() {
           )}
           You don&apos;t get there by filming more days. You film in batches, cut every clip into several hook versions, and post them across more warmed-up accounts.
         </p>
-        <ol className="mt-4 grid gap-2 text-[13px] sm:grid-cols-2 lg:grid-cols-7">
+        <ol className="mt-4 grid gap-2 text-[13px] sm:grid-cols-4 lg:grid-cols-8">
           {ORDER.map(([step, id], i) => {
             const a = AGENTS.find((x) => x.id === id)!;
             return (
@@ -94,6 +95,11 @@ export default function AgentsPage() {
                   </dl>
                 </div>
                 <div className="flex shrink-0 items-center gap-2">
+                  {id === "analytics" && (
+                    <Link href="/ugc/goal#improve" className="dm-btn-ghost h-9 px-3.5 text-[13px]">
+                      Open the Goal page
+                    </Link>
+                  )}
                   {id === "editor" && (
                     <Link href="/ugc/editor" className="dm-btn-ghost h-9 px-3.5 text-[13px]">
                       Open the editor
