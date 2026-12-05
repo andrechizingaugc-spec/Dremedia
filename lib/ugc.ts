@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-02";
+export const SNAPSHOT_DATE = "2026-12-05";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -253,6 +253,7 @@ const CLUELY_ROWS: Row[] = [
   ["ig-DfaKrEbt7fI", "Parakeet AI", "arjun_interview.prep", "76K", "313", 0.4, "2026-11-06", "Secret AI helper", "productivity", "This generation forgot how to work", 28, "cl-interview"],
   ["ig-Df-MWbFtoQp", "Parakeet AI", "arjun_interview.prep", "76K", "499", 0.7, "2026-11-20", "Secret AI helper", "productivity", "Hands up, hands down: the interviewer's cheating test", 28, "cl-interview"],
   ["ig-Df2x77SSSCZ", "Parakeet AI", "arjun_interview.prep", "71K", "285", 0.4, "2026-11-17", "Secret AI helper", "productivity", "This is how interviews are cracked in 2026", 30, "cl-interview"],
+  ["ig-DgfrK3btB93", "Parakeet AI", "arjun_interview.prep", "63K", "220", 0.4, "2026-12-03", "Secret AI helper", "productivity", "People are getting creative to land jobs (hands up, hands down, then a coding question)", 28, "cl-interview"],
   ["ig-DfujL_fNDif", "Parakeet AI", "arjun_interview.prep", "63K", "441", 0.7, "2026-11-14", "Secret AI helper", "productivity", "HR won't believe this fresher", 29, "cl-interview"],
   ["ig-DfughGmNx7_", "Parakeet AI", "arjun_interview.prep", "62K", "203", 0.3, "2026-11-14", "Secret AI helper", "productivity", "HR is not ready for this generation", 23, "cl-interview"],
   ["ig-DfsA6CPti4X", "Parakeet AI", "arjun_interview.prep", "60K", "1K", 1.7, "2026-11-13", "Secret AI helper", "productivity", "HR thinks bro has 5 years of experience", 28, "cl-interview"],
@@ -282,6 +283,7 @@ const POLIFLY_ROWS: Row[] = [
   ["tt-7702949002983116062", "Kalshi", "takeapoint", "76K", "4K", 5.7, "2026-10-31", "Interview & podcast", "finance", "Is 40 crazy? (UFC lightweight odds)", 87, "pf-breakdown"],
   ["tt-7708084391628557598", "Kalshi", "takeapoint", "71K", "2.9K", 4.4, "2026-11-14", "Interview & podcast", "finance", "Is that crazy? (UFC 334 Gane vs Hokit odds)", 63, "pf-breakdown"],
   ["tt-7708145561341349150", "Kalshi", "takeapoint", "59K", "2.3K", 4.1, "2026-11-14", "Interview & podcast", "finance", "We have already seen this fight (UFC 334 odds)", 26, "pf-breakdown"],
+  ["tt-7715208688335736095", "Kalshi", "takeapoint", "55K", "2.1K", 4.3, "2026-12-03", "Interview & podcast", "finance", "I can name one welterweight that can beat Yaroslav (UFC Garry vs Amosov odds)", 66, "pf-breakdown"],
   ["tt-7707858068159221006", "Kalshi", "takeapoint", "55K", "2.8K", 5.5, "2026-11-14", "Interview & podcast", "finance", "Do you disagree? (UFC 334 odds)", 86, "pf-breakdown"],
   ["tt-7705175115566239007", "Kalshi", "takeapoint", "51K", "2.5K", 5.3, "2026-11-06", "Interview & podcast", "finance", "Do you hate this list? (UFC Fight Night odds)", 72, "pf-breakdown"],
 ];
