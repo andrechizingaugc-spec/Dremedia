@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-05";
+export const SNAPSHOT_DATE = "2026-12-06";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -282,6 +282,7 @@ const POLIFLY_ROWS: Row[] = [
   ["tt-7705536543435410718", "Kalshi", "takeapoint", "76K", "3.7K", 5.2, "2026-11-07", "Interview & podcast", "finance", "Johnny Walker KO'd Waldo (UFC Fight Night odds)", 25, "pf-breakdown"],
   ["tt-7702949002983116062", "Kalshi", "takeapoint", "76K", "4K", 5.7, "2026-10-31", "Interview & podcast", "finance", "Is 40 crazy? (UFC lightweight odds)", 87, "pf-breakdown"],
   ["tt-7708084391628557598", "Kalshi", "takeapoint", "71K", "2.9K", 4.4, "2026-11-14", "Interview & podcast", "finance", "Is that crazy? (UFC 334 Gane vs Hokit odds)", 63, "pf-breakdown"],
+  ["tt-7715578179192245534", "Kalshi", "takeapoint", "66K", "2.7K", 4.4, "2026-12-04", "Interview & podcast", "finance", "Is this list crazy? Five welterweights who beat Ian Garry (UFC Garry vs Amosov odds)", 71, "pf-breakdown"],
   ["tt-7708145561341349150", "Kalshi", "takeapoint", "59K", "2.3K", 4.1, "2026-11-14", "Interview & podcast", "finance", "We have already seen this fight (UFC 334 odds)", 26, "pf-breakdown"],
   ["tt-7715208688335736095", "Kalshi", "takeapoint", "55K", "2.1K", 4.3, "2026-12-03", "Interview & podcast", "finance", "I can name one welterweight that can beat Yaroslav (UFC Garry vs Amosov odds)", 66, "pf-breakdown"],
   ["tt-7707858068159221006", "Kalshi", "takeapoint", "55K", "2.8K", 5.5, "2026-11-14", "Interview & podcast", "finance", "Do you disagree? (UFC 334 odds)", 86, "pf-breakdown"],
