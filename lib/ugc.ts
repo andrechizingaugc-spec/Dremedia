@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-10";
+export const SNAPSHOT_DATE = "2026-12-13";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -292,6 +292,7 @@ const POLIFLY_ROWS: Row[] = [
   ["tt-7715820804373613855", "Kalshi", "takeapoint", "56K", "1.2K", 2.4, "2026-12-05", "Interview & podcast", "finance", "Ian Garry just lost to Yaroslav. Were you surprised he was the Kalshi favorite?", 34, "pf-breakdown"],
   ["tt-7715820474806193439", "Kalshi", "takeapoint", "55K", "1.1K", 2.2, "2026-12-05", "Interview & podcast", "finance", "Israel Adesanya just knocked out Roman Kopylov (we're from the future)", 34, "pf-breakdown"],
   ["tt-7715628733184396574", "Kalshi", "takeapoint", "53K", "1.6K", 3.2, "2026-12-05", "Interview & podcast", "finance", "I can name one middleweight that could beat Roman Kopylov (UFC Adesanya vs Kopylov odds)", 83, "pf-breakdown"],
+  ["tt-7718207823334608142", "Kalshi", "takeapoint", "55K", "1.8K", 3.6, "2026-12-12", "Interview & podcast", "finance", "Is he crazy, or does Alex Pereira need to go back to light heavyweight? (UFC 335 Pereira vs Pavlovich odds)", 85, "pf-breakdown"],
 ];
 
 // full breakdowns from DarkUGC's video analysis
