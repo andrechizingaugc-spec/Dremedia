@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-13";
+export const SNAPSHOT_DATE = "2026-12-14";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -293,6 +293,8 @@ const POLIFLY_ROWS: Row[] = [
   ["tt-7715820474806193439", "Kalshi", "takeapoint", "55K", "1.1K", 2.2, "2026-12-05", "Interview & podcast", "finance", "Israel Adesanya just knocked out Roman Kopylov (we're from the future)", 34, "pf-breakdown"],
   ["tt-7715628733184396574", "Kalshi", "takeapoint", "53K", "1.6K", 3.2, "2026-12-05", "Interview & podcast", "finance", "I can name one middleweight that could beat Roman Kopylov (UFC Adesanya vs Kopylov odds)", 83, "pf-breakdown"],
   ["tt-7718207823334608142", "Kalshi", "takeapoint", "55K", "1.8K", 3.6, "2026-12-12", "Interview & podcast", "finance", "Is he crazy, or does Alex Pereira need to go back to light heavyweight? (UFC 335 Pereira vs Pavlovich odds)", 85, "pf-breakdown"],
+  ["tt-7718452522154872095", "Kalshi", "takeapoint", "99K", "3.5K", 3.9, "2026-12-12", "Interview & podcast", "finance", "I can name one lightweight that could beat Diego Lopes (UFC 335 Oliveira vs Lopes odds)", 57, "pf-breakdown"],
+  ["tt-7718557926318705934", "Kalshi", "takeapoint", "54K", "3.6K", 6.8, "2026-12-12", "Interview & podcast", "finance", "Alex Pereira just knocked out Sergei Pavlovich, and Kalshi had Pavlovich as the favorite", 31, "pf-breakdown"],
 ];
 
 // full breakdowns from DarkUGC's video analysis
