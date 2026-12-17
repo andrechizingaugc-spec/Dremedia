@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-14";
+export const SNAPSHOT_DATE = "2026-12-17";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -181,6 +181,7 @@ const ROWS: Row[] = [
   ["tt-7684856725291142421", "Composio", "alessio.hackss", "1.6M", "79K", 5.1, "2026-09-13", "Storytime & rant", "developer-tools", "What was bro thinking (emailing millionaires for $1)", 0, F.thousand],
   ["tt-7672924693388725537", "Composio", "tor.hacks", "1.1M", "37K", 3.4, "2026-08-11", "Explainer + screen", "developer-tools", "I did NOT expect this… (asking millionaires for $1)", 0, F.thousand],
   ["tt-7669513090530086146", "Composio", "raycomposes", "1M", "40K", 3.8, "2026-08-02", "Storytime & rant", "developer-tools", "Might be the new method (DMing for $1)", 0, F.thousand],
+  ["ig-DgtrvaUB9q0", "Composio", "abbi.hacks", "103K", "477", 0.8, "2026-12-09", "Explainer + screen", "developer-tools", "ChatGPT Plus is now free for all students, so let me show you how to make it 10x more useful", 22, F.claude],
   ["tt-7631036581805067533", "Lovable", "s1lentsimulation", "6.9M", "566K", 11.2, "2026-04-21", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid, you can literally call every local business", 64, F.coldCall],
   ["tt-7633075751037734158", "Lovable", "gozie.okenu", "5.2M", "477K", 10.7, "2026-04-26", "Acted sketch", "developer-tools", "If you're a 17-year-old smart kid (acted sketch)", 63, F.coldCall],
   ["tt-7640552797901032734", "Lovable", "crys.lovable", "3.5M", "351K", 15.5, "2026-05-16", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid…", 59, F.maps],
