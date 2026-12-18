@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-17";
+export const SNAPSHOT_DATE = "2026-12-18";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -92,6 +92,7 @@ const F = {
 const ROWS: Row[] = [
   // ---- OpenArt: the brand Dare's formats are copied from
   ["ig-DbGJMKPgOTB", "OpenArt", "stee.ugc", "1.1M", "25K", 2.5, "2026-07-22", "Explainer + screen", "creative-tools", "If I lost everything and had 28 days to get a BMW M4, this is exactly what I'd do", 0, F.bmw],
+  ["tt-7717681068152737037", "OpenArt", "lizzyhustles", "925K", "27K", 5.4, "2026-12-10", "Explainer + screen", "creative-tools", "Too many people copied her, so she took the video down, but I got the guide (OpenArt Roblox method)", 55, F.deleting],
   ["ig-DcDBMVdtEtK", "OpenArt", "steeslovable", "774K", "16K", 2.2, "2026-08-15", "Screen demo", "creative-tools", "Claude + Shorts = $478/day (the same edit thecal.mp3 reposts)", 0, F.claude],
   ["ig-DcRJ2CUx1ho", "OpenArt", "openart_withfandy", "772K", "858", 0.1, "2026-08-20", "Explainer + screen", "creative-tools", "Cast yourself in a music video with OpenArt Director", 0, F.astraUgc],
   ["ig-DbHOqJlPhH3", "OpenArt", "stee.ugc", "607K", "7K", 1.4, "2026-07-22", "Explainer + screen", "creative-tools", "How to get a Porsche 911 in 28 days", 0, F.porsche],
@@ -113,8 +114,10 @@ const ROWS: Row[] = [
   ["tt-7693403434975825182", "OpenArt", "laddy.ai", "237K", "12K", 11.1, "2026-10-06", "Explainer + screen", "creative-tools", "The influencer OpenArt method is cooking", 43, F.astraUgc],
   ["ig-Da__imCMKcJ", "OpenArt", "stee.ugc", "235K", "7K", 3.1, "2026-07-20", "Explainer + screen", "creative-tools", "Laziest way to get a BMW M4", 0, F.ifHad],
   ["tt-7699231376385543445", "OpenArt", "nik1hustles", "178K", "12K", 10.2, "2026-10-21", "Explainer + screen", "creative-tools", "Stop scrolling and start creating", 79, F.claude],
+  ["tt-7717057386011168030", "OpenArt", "ameer.generated", "155K", "588", 0.6, "2026-12-08", "Explainer + screen", "creative-tools", "Watch this and let me know if this is crazy (AI monster dance shorts made with OpenArt)", 41, F.reaction],
   ["tt-7703623744102599966", "OpenArt", "crysxmp4", "151K", "9.9K", 12.3, "2026-11-02", "Explainer + screen", "creative-tools", "OpenArt is printing rn (YouTube monetization)", 79, F.claude],
   ["ig-DeAHd5Wt6V2", "OpenArt", "agat.vibedirects", "141K", "1.1K", 1.5, "2026-10-02", "Screen demo", "creative-tools", "OpenArt has changed the game", 0, F.astraUgc],
+  ["tt-7716325994075901215", "OpenArt", "ameer.generated", "127K", "406", 0.5, "2026-12-06", "Explainer + screen", "creative-tools", "Watch this and let me know if this is crazy (a whole YouTube channel of AI dance shorts)", 41, F.reaction],
   ["tt-7701091417401117974", "OpenArt", "davestestingai", "104K", "1.5K", 2.8, "2026-10-26", "Explainer + screen", "creative-tools", "Start an explainer YouTube channel with OpenArt (take 2)", 86, F.claude],
   ["ig-Dd9RZBHNOIJ", "OpenArt", "agat.vibedirects", "62K", "444", 1.4, "2026-10-01", "Screen demo", "creative-tools", "OpenArt is a game changer", 0, F.astraUgc],
   // ---- Higgsfield: the same AI money methods
@@ -182,6 +185,7 @@ const ROWS: Row[] = [
   ["tt-7672924693388725537", "Composio", "tor.hacks", "1.1M", "37K", 3.4, "2026-08-11", "Explainer + screen", "developer-tools", "I did NOT expect this… (asking millionaires for $1)", 0, F.thousand],
   ["tt-7669513090530086146", "Composio", "raycomposes", "1M", "40K", 3.8, "2026-08-02", "Storytime & rant", "developer-tools", "Might be the new method (DMing for $1)", 0, F.thousand],
   ["ig-DgtrvaUB9q0", "Composio", "abbi.hacks", "103K", "477", 0.8, "2026-12-09", "Explainer + screen", "developer-tools", "ChatGPT Plus is now free for all students, so let me show you how to make it 10x more useful", 22, F.claude],
+  ["tt-7719157896885390606", "Composio", "phamhacks", "97K", "3.8K", 4.4, "2026-12-14", "Explainer + screen", "developer-tools", "I emailed 250 million people asking each of them for just $1", 52, F.thousand],
   ["tt-7631036581805067533", "Lovable", "s1lentsimulation", "6.9M", "566K", 11.2, "2026-04-21", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid, you can literally call every local business", 64, F.coldCall],
   ["tt-7633075751037734158", "Lovable", "gozie.okenu", "5.2M", "477K", 10.7, "2026-04-26", "Acted sketch", "developer-tools", "If you're a 17-year-old smart kid (acted sketch)", 63, F.coldCall],
   ["tt-7640552797901032734", "Lovable", "crys.lovable", "3.5M", "351K", 15.5, "2026-05-16", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid…", 59, F.maps],
