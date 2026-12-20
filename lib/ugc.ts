@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-19";
+export const SNAPSHOT_DATE = "2026-12-20";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -120,6 +120,7 @@ const ROWS: Row[] = [
   ["tt-7716325994075901215", "OpenArt", "ameer.generated", "127K", "406", 0.5, "2026-12-06", "Explainer + screen", "creative-tools", "Watch this and let me know if this is crazy (a whole YouTube channel of AI dance shorts)", 41, F.reaction],
   ["ig-DhEsXxgtlSS", "OpenArt", "sarahreal.ai", "109K", "5.2K", 4.9, "2026-12-18", "Explainer + screen", "creative-tools", "Watch this (a 3D animated short about a toddler and her busy dad, then how to make them with ChatGPT and OpenArt Director)", 59, F.reaction],
   ["tt-7701091417401117974", "OpenArt", "davestestingai", "104K", "1.5K", 2.8, "2026-10-26", "Explainer + screen", "creative-tools", "Start an explainer YouTube channel with OpenArt (take 2)", 86, F.claude],
+  ["ig-DhHE35TNdk1", "OpenArt", "sarahreal.ai", "68K", "1.4K", 2.3, "2026-12-19", "Explainer + screen", "creative-tools", "Who is this man? I don't think we were supposed to see this (a green screen reaction to his ChatGPT and OpenArt Roblox shorts method)", 80, F.deleting],
   ["ig-DhD4SDCytAk", "OpenArt", "sarahreal.ai", "67K", "2.2K", 3.7, "2026-12-17", "Explainer + screen", "creative-tools", "We definitely were not supposed to see this (a masked guy leaks his OpenArt shorts method before deleting it)", 78, F.deleting],
   ["ig-Dd9RZBHNOIJ", "OpenArt", "agat.vibedirects", "62K", "444", 1.4, "2026-10-01", "Screen demo", "creative-tools", "OpenArt is a game changer", 0, F.astraUgc],
   // ---- Higgsfield: the same AI money methods
