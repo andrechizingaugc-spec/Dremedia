@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-20";
+export const SNAPSHOT_DATE = "2026-12-22";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -121,6 +121,7 @@ const ROWS: Row[] = [
   ["ig-DhEsXxgtlSS", "OpenArt", "sarahreal.ai", "109K", "5.2K", 4.9, "2026-12-18", "Explainer + screen", "creative-tools", "Watch this (a 3D animated short about a toddler and her busy dad, then how to make them with ChatGPT and OpenArt Director)", 59, F.reaction],
   ["tt-7701091417401117974", "OpenArt", "davestestingai", "104K", "1.5K", 2.8, "2026-10-26", "Explainer + screen", "creative-tools", "Start an explainer YouTube channel with OpenArt (take 2)", 86, F.claude],
   ["ig-DhHE35TNdk1", "OpenArt", "sarahreal.ai", "68K", "1.4K", 2.3, "2026-12-19", "Explainer + screen", "creative-tools", "Who is this man? I don't think we were supposed to see this (a green screen reaction to his ChatGPT and OpenArt Roblox shorts method)", 80, F.deleting],
+  ["ig-DhMaq8AP5c-", "OpenArt", "sarahreal.ai", "143K", "4.6K", 3.4, "2026-12-21", "Reacts to the app", "creative-tools", "Who is this man? I don't think we were supposed to see this (he's deleting his ChatGPT and OpenArt short film YouTube method in 12 hours)", 68, F.deleting],
   ["ig-DhD4SDCytAk", "OpenArt", "sarahreal.ai", "67K", "2.2K", 3.7, "2026-12-17", "Explainer + screen", "creative-tools", "We definitely were not supposed to see this (a masked guy leaks his OpenArt shorts method before deleting it)", 78, F.deleting],
   ["ig-Dd9RZBHNOIJ", "OpenArt", "agat.vibedirects", "62K", "444", 1.4, "2026-10-01", "Screen demo", "creative-tools", "OpenArt is a game changer", 0, F.astraUgc],
   // ---- Higgsfield: the same AI money methods
@@ -302,6 +303,7 @@ const POLIFLY_ROWS: Row[] = [
   ["tt-7715628733184396574", "Kalshi", "takeapoint", "53K", "1.6K", 3.2, "2026-12-05", "Interview & podcast", "finance", "I can name one middleweight that could beat Roman Kopylov (UFC Adesanya vs Kopylov odds)", 83, "pf-breakdown"],
   ["tt-7718207823334608142", "Kalshi", "takeapoint", "55K", "1.8K", 3.6, "2026-12-12", "Interview & podcast", "finance", "Is he crazy, or does Alex Pereira need to go back to light heavyweight? (UFC 335 Pereira vs Pavlovich odds)", 85, "pf-breakdown"],
   ["tt-7718452522154872095", "Kalshi", "takeapoint", "99K", "3.5K", 3.9, "2026-12-12", "Interview & podcast", "finance", "I can name one lightweight that could beat Diego Lopes (UFC 335 Oliveira vs Lopes odds)", 57, "pf-breakdown"],
+  ["tt-7721472400419851533", "Kalshi", "takeapoint", "63K", "2.8K", 4.8, "2026-12-20", "Interview & podcast", "finance", "You really think Diego Lopes beats everyone in the top five at lightweight? (Kalshi 2027 lightweight title odds)", 75, "pf-breakdown"],
   ["tt-7718557926318705934", "Kalshi", "takeapoint", "54K", "3.6K", 6.8, "2026-12-12", "Interview & podcast", "finance", "Alex Pereira just knocked out Sergei Pavlovich, and Kalshi had Pavlovich as the favorite", 31, "pf-breakdown"],
 ];
 
