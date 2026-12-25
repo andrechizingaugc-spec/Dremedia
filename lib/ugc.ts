@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-24";
+export const SNAPSHOT_DATE = "2026-12-25";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -122,6 +122,7 @@ const ROWS: Row[] = [
   ["tt-7701091417401117974", "OpenArt", "davestestingai", "104K", "1.5K", 2.8, "2026-10-26", "Explainer + screen", "creative-tools", "Start an explainer YouTube channel with OpenArt (take 2)", 86, F.claude],
   ["ig-DhHE35TNdk1", "OpenArt", "sarahreal.ai", "68K", "1.4K", 2.3, "2026-12-19", "Explainer + screen", "creative-tools", "Who is this man? I don't think we were supposed to see this (a green screen reaction to his ChatGPT and OpenArt Roblox shorts method)", 80, F.deleting],
   ["ig-DhRm5P0P5Ra", "OpenArt", "sarahreal.ai", "204K", "4.6K", 2.4, "2026-12-23", "Explainer + screen", "creative-tools", "Who is this man? I don't think we were supposed to see this (a leaked ChatGPT and OpenArt automated YouTube videos method he says he'll delete soon)", 69, F.deleting],
+  ["ig-DhTrQefBSsF", "OpenArt", "sarahreal.ai", "56K", "2.9K", 5.2, "2026-12-23", "Explainer + screen", "creative-tools", "You just watched that entire video, didn't you? (a viral 3D animated short, then how to make Pixar-style shorts with ChatGPT and OpenArt Director)", 67, F.reaction],
   ["ig-DhMaq8AP5c-", "OpenArt", "sarahreal.ai", "143K", "4.6K", 3.4, "2026-12-21", "Reacts to the app", "creative-tools", "Who is this man? I don't think we were supposed to see this (he's deleting his ChatGPT and OpenArt short film YouTube method in 12 hours)", 68, F.deleting],
   ["ig-DhOya0UBKs9", "OpenArt", "sarahreal.ai", "69K", "1.7K", 2.7, "2026-12-22", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (a leaked ChatGPT and OpenArt Roblox YouTube videos method)", 69, F.deleting],
   ["ig-DhD4SDCytAk", "OpenArt", "sarahreal.ai", "67K", "2.2K", 3.7, "2026-12-17", "Explainer + screen", "creative-tools", "We definitely were not supposed to see this (a masked guy leaks his OpenArt shorts method before deleting it)", 78, F.deleting],
