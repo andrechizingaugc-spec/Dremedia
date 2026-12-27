@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-26";
+export const SNAPSHOT_DATE = "2026-12-27";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -123,6 +123,7 @@ const ROWS: Row[] = [
   ["ig-DhHE35TNdk1", "OpenArt", "sarahreal.ai", "68K", "1.4K", 2.3, "2026-12-19", "Explainer + screen", "creative-tools", "Who is this man? I don't think we were supposed to see this (a green screen reaction to his ChatGPT and OpenArt Roblox shorts method)", 80, F.deleting],
   ["ig-DhRm5P0P5Ra", "OpenArt", "sarahreal.ai", "204K", "4.6K", 2.4, "2026-12-23", "Explainer + screen", "creative-tools", "Who is this man? I don't think we were supposed to see this (a leaked ChatGPT and OpenArt automated YouTube videos method he says he'll delete soon)", 69, F.deleting],
   ["ig-DhW7WFdB24s", "OpenArt", "sarahreal.ai", "117K", "3K", 2.7, "2026-12-25", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (a leaked ChatGPT and OpenArt Short Film Quick Start method for faceless YouTube, up for 12 hours only)", 69, F.deleting],
+  ["ig-DhZg3ZexbSX", "OpenArt", "sarahreal.ai", "60K", "1.8K", 3.1, "2026-12-26", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (he's deleting his ChatGPT and OpenArt Short Film faceless YouTube method in 12 hours)", 69, F.deleting],
   ["ig-DhTrQefBSsF", "OpenArt", "sarahreal.ai", "56K", "2.9K", 5.2, "2026-12-23", "Explainer + screen", "creative-tools", "You just watched that entire video, didn't you? (a viral 3D animated short, then how to make Pixar-style shorts with ChatGPT and OpenArt Director)", 67, F.reaction],
   ["ig-DhMaq8AP5c-", "OpenArt", "sarahreal.ai", "143K", "4.6K", 3.4, "2026-12-21", "Reacts to the app", "creative-tools", "Who is this man? I don't think we were supposed to see this (he's deleting his ChatGPT and OpenArt short film YouTube method in 12 hours)", 68, F.deleting],
   ["ig-DhOya0UBKs9", "OpenArt", "sarahreal.ai", "69K", "1.7K", 2.7, "2026-12-22", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (a leaked ChatGPT and OpenArt Roblox YouTube videos method)", 69, F.deleting],
@@ -194,6 +195,7 @@ const ROWS: Row[] = [
   ["tt-7669513090530086146", "Composio", "raycomposes", "1M", "40K", 3.8, "2026-08-02", "Storytime & rant", "developer-tools", "Might be the new method (DMing for $1)", 0, F.thousand],
   ["ig-DgtrvaUB9q0", "Composio", "abbi.hacks", "103K", "477", 0.8, "2026-12-09", "Explainer + screen", "developer-tools", "ChatGPT Plus is now free for all students, so let me show you how to make it 10x more useful", 22, F.claude],
   ["tt-7719157896885390606", "Composio", "phamhacks", "97K", "3.8K", 4.4, "2026-12-14", "Explainer + screen", "developer-tools", "I emailed 250 million people asking each of them for just $1", 52, F.thousand],
+  ["tt-7722640683164503309", "Composio", "phamhacks", "61K", "2.5K", 4.8, "2026-12-23", "Storytime & rant", "developer-tools", "Why spend hundreds on cologne when you can ask every fragrance company for a free one? (3,400 emails sent through ChatGPT and Composio)", 49, F.thousand],
   ["tt-7631036581805067533", "Lovable", "s1lentsimulation", "6.9M", "566K", 11.2, "2026-04-21", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid, you can literally call every local business", 64, F.coldCall],
   ["tt-7633075751037734158", "Lovable", "gozie.okenu", "5.2M", "477K", 10.7, "2026-04-26", "Acted sketch", "developer-tools", "If you're a 17-year-old smart kid (acted sketch)", 63, F.coldCall],
   ["tt-7640552797901032734", "Lovable", "crys.lovable", "3.5M", "351K", 15.5, "2026-05-16", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid…", 59, F.maps],
