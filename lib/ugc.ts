@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-28";
+export const SNAPSHOT_DATE = "2026-12-29";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -125,6 +125,7 @@ const ROWS: Row[] = [
   ["ig-DhW7WFdB24s", "OpenArt", "sarahreal.ai", "117K", "3K", 2.7, "2026-12-25", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (a leaked ChatGPT and OpenArt Short Film Quick Start method for faceless YouTube, up for 12 hours only)", 69, F.deleting],
   ["ig-DhZg3ZexbSX", "OpenArt", "sarahreal.ai", "60K", "1.8K", 3.1, "2026-12-26", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (he's deleting his ChatGPT and OpenArt Short Film faceless YouTube method in 12 hours)", 69, F.deleting],
   ["ig-Dhbm_-WNVrq", "OpenArt", "sarahreal.ai", "138K", "5.9K", 4.4, "2026-12-27", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (he's deleting his ChatGPT and OpenArt faceless YouTube method soon)", 69, F.deleting],
+  ["ig-DherTI2O_U1", "OpenArt", "sarahreal.ai", "78K", "2.4K", 3.2, "2026-12-28", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (a stitched ChatGPT and OpenArt Short Film method for Roblox-style faceless YouTube videos, guide in the comments)", 84, F.deleting],
   ["ig-DhTrQefBSsF", "OpenArt", "sarahreal.ai", "56K", "2.9K", 5.2, "2026-12-23", "Explainer + screen", "creative-tools", "You just watched that entire video, didn't you? (a viral 3D animated short, then how to make Pixar-style shorts with ChatGPT and OpenArt Director)", 67, F.reaction],
   ["ig-DhMaq8AP5c-", "OpenArt", "sarahreal.ai", "143K", "4.6K", 3.4, "2026-12-21", "Reacts to the app", "creative-tools", "Who is this man? I don't think we were supposed to see this (he's deleting his ChatGPT and OpenArt short film YouTube method in 12 hours)", 68, F.deleting],
   ["ig-DhOya0UBKs9", "OpenArt", "sarahreal.ai", "69K", "1.7K", 2.7, "2026-12-22", "Explainer + screen", "creative-tools", "Who is this guy? I don't think we were supposed to see this (a leaked ChatGPT and OpenArt Roblox YouTube videos method)", 69, F.deleting],
