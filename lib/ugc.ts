@@ -5,7 +5,7 @@
 import { LIBRARY } from "./dare";
 import { anyFormat, campaignByKey, type CampaignKey } from "./campaigns";
 
-export const SNAPSHOT_DATE = "2026-12-29";
+export const SNAPSHOT_DATE = "2026-12-31";
 
 /** "1.6M" -> 1600000 */
 export function n(s: string | number): number {
@@ -198,6 +198,8 @@ const ROWS: Row[] = [
   ["ig-DgtrvaUB9q0", "Composio", "abbi.hacks", "103K", "477", 0.8, "2026-12-09", "Explainer + screen", "developer-tools", "ChatGPT Plus is now free for all students, so let me show you how to make it 10x more useful", 22, F.claude],
   ["tt-7719157896885390606", "Composio", "phamhacks", "97K", "3.8K", 4.4, "2026-12-14", "Explainer + screen", "developer-tools", "I emailed 250 million people asking each of them for just $1", 52, F.thousand],
   ["tt-7722640683164503309", "Composio", "phamhacks", "61K", "2.5K", 4.8, "2026-12-23", "Storytime & rant", "developer-tools", "Why spend hundreds on cologne when you can ask every fragrance company for a free one? (3,400 emails sent through ChatGPT and Composio)", 49, F.thousand],
+  ["tt-7724566370788117773", "Composio", "phamhacks", "131K", "7.3K", 6.5, "2026-12-29", "Storytime & rant", "developer-tools", "Why buy an RTX 5090 when you can ask every gaming company for a free one? (3,028 emails sent through ChatGPT and Composio)", 54, F.thousand],
+  ["tt-7724440937576860941", "Composio", "phamhacks", "119K", "5.1K", 4.7, "2026-12-28", "Storytime & rant", "developer-tools", "I emailed 100 million people asking each of them for $100", 51, F.thousand],
   ["tt-7631036581805067533", "Lovable", "s1lentsimulation", "6.9M", "566K", 11.2, "2026-04-21", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid, you can literally call every local business", 64, F.coldCall],
   ["tt-7633075751037734158", "Lovable", "gozie.okenu", "5.2M", "477K", 10.7, "2026-04-26", "Acted sketch", "developer-tools", "If you're a 17-year-old smart kid (acted sketch)", 63, F.coldCall],
   ["tt-7640552797901032734", "Lovable", "crys.lovable", "3.5M", "351K", 15.5, "2026-05-16", "Explainer + screen", "developer-tools", "If you're a 17-year-old smart kid…", 59, F.maps],
